@@ -65,7 +65,7 @@ export default{
 
 
 
-### ref
+### ref/reactive
 
 - script 안에서 변수가 변경된다고 해도 템플릿에 반영이 되지 않는다고 함
 --> ref 모듈을 사용해야 해야 'reactive' 하게 만들 수 있음
