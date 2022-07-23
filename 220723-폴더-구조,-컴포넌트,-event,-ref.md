@@ -65,3 +65,34 @@ let: 변경가능
 </template>
 
 ```
+
+
+
+### ref
+
+- script 안에서 변수가 변경된다고 해도 템플릿에 반영이 되지 않는다고 함
+--> ref 모듈을 사용해야 해야 'reactive' 하게 만들 수 있음
+
+
+```
+<script>
+import {ref} from 'vue';    // import
+
+export default{
+  setup(){
+    const name = ref('coder');    // ref로 감싸줌
+
+    const updateName = () => {
+      name.value = 'coder5';    // .value 를 사용해서 변경
+    };
+
+    // object return, template 안에서 접근 가능해짐
+    return {
+      name,
+      updateName
+    }
+  }
+}
+</script>
+
+```
