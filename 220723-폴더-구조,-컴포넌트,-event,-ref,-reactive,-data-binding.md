@@ -2,7 +2,7 @@
 
 - dependencies: 개발, production 시 모두 포함
 - devDependencies: 개발에는 포함, production 시는 미포함
---> 설치된 패키지는 node-modules 에서 확인 가능
+💡 설치된 패키지는 node-modules 에서 확인 가능
 
 
 ***
@@ -91,7 +91,7 @@ import {reactive} from 'vue';    // import
 export default{
   setup(){
     const name1 = ref('coder');    // ref로 감싸줌
-    const name2 = reactive({
+    const name2 = reactive({       // reactive 로 감싸줌
       id: 1
     });
 
@@ -100,7 +100,6 @@ export default{
       name2.id = 5;   // 바로 접근 가능
     };
 
-    // object return, template 안에서 접근 가능해짐
     return {
       name1,
       name2,
