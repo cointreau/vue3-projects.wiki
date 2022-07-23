@@ -5,6 +5,9 @@
 > 설치된 패키지는 node-modules 에서 확인 가능
 
 
+***
+
+
 ### vue 컴포넌트
 
 - (.vue) 단위
@@ -44,6 +47,8 @@ export default{
 
 ```
 
+***
+
 
 ### const/let, event
 
@@ -63,6 +68,8 @@ export default{
 
 ```
 
+
+***
 
 
 ### ref/reactive
