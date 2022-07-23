@@ -2,7 +2,7 @@
 
 - dependencies: 개발, production 시 모두 포함
 - devDependencies: 개발에는 포함, production 시는 미포함
-> 설치된 패키지는 node-modules 에서 확인 가능
+--> 설치된 패키지는 node-modules 에서 확인 가능
 
 
 ***
