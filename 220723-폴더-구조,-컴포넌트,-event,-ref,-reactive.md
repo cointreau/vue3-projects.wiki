@@ -76,7 +76,9 @@ export default{
 
 - script 안에서 변수가 변경된다고 해도 템플릿에 반영이 되지 않는다고 함
 --> ref 모듈을 사용해야 해야 'reactive' 하게 만들 수 있음
-- 단, 기본 자료형(string, 숫자 등)은 ref 사용(.value 를 사용해 변경), object/array 사용시에는 reactive 를 사용(바로 접근)
+
+- 기본 자료형(string, 숫자 등): ref 사용(script 안에서 .value 를 사용해 접근하고 template 안에서는 .value 사용할 필요 없음)
+- object/array 사용시에는 reactive 를 사용(바로 접근)
 
 
 ```
