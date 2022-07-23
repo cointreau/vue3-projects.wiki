@@ -55,6 +55,8 @@ export default{
 - const: 불변
 - let: 변경가능
 
+- html 내에서 js 함수와 바인딩할 때 `v-on:` 이나 `@` 를 사용할 수 있다.
+
 ```
 
 <template>
@@ -109,3 +111,10 @@ export default{
 </script>
 
 ```
+
+***
+
+
+### data binding
+
+- html 에서 data bind 시 `v-bind`: 나 `:` 를 사용할 수 있다.
