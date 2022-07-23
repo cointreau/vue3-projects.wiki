@@ -13,7 +13,7 @@
 2. script: js logic
 3. style: css 코드 포함
 
-options api, composition api(vue3용)
+- options api, composition api(vue3용)
 
 예시
 ```
@@ -47,15 +47,12 @@ export default{
 
 ### const/let, event
 
-const: 불변
-let: 변경가능
+- const: 불변
+- let: 변경가능
 
 ```
 
 <template>
-  <div class="name">
-    {{ name }}    <!-- {{ object }} 형식으로 사용 -->
-  </div>
   <button 
     class="btn btn-primary"
     @click="updateName"
@@ -72,23 +69,30 @@ let: 변경가능
 
 - script 안에서 변수가 변경된다고 해도 템플릿에 반영이 되지 않는다고 함
 --> ref 모듈을 사용해야 해야 'reactive' 하게 만들 수 있음
+- 단, 기본 자료형(string, 숫자 등)은 ref 사용(.value 를 사용해 변경), object/array 사용시에는 reactive 를 사용(바로 접근)
 
 
 ```
 <script>
 import {ref} from 'vue';    // import
+import {reactive} from 'vue';    // import
 
 export default{
   setup(){
-    const name = ref('coder');    // ref로 감싸줌
+    const name1 = ref('coder');    // ref로 감싸줌
+    const name2 = reactive({
+      id: 1
+    });
 
     const updateName = () => {
-      name.value = 'coder5';    // .value 를 사용해서 변경
+      name1.value = 'coder5';    // .value 를 사용해서 변경
+      name2.id = 5;   // 바로 접근 가능
     };
 
     // object return, template 안에서 접근 가능해짐
     return {
-      name,
+      name1,
+      name2,
       updateName
     }
   }
