@@ -41,3 +41,6 @@ export default{
 
 * div 태그는 그저 논리적인 구분일 뿐임.(레이아웃 설계 용도)
 
+* @submit 은 form 이 제출될 때 실행되는 이벤트, 링크 참조
+
+https://velog.io/@ohmy0418/%EC%9D%B4%EB%B2%A4%ED%8A%B8-%ED%95%B8%EB%93%A4%EB%A7%81v-on
