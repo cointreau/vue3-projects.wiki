@@ -42,6 +42,10 @@ v-show 의 조건이 만족이 되었을 때 보이게 된다. 이때 inspect �
 
 반면 v-if 를 사용했을 때는 inspect 를 해도 아예 div 가 보이지 않는다. 렌더링을 할 때 조건에 만족하는 것만 나오기 때문이다.
 
+v-if 는 toggle 할 때 비용이 많이 들고, v-show 는 초기 렌더링할 때 비용이 많이 든다.
+
+(v-show 는 초기에 둘다 렌더링을 하지만, v-if 는 한개만 하면 되니깐..)
+
 * v-show 를 사용한 코드
 
 ```
@@ -51,7 +55,6 @@ v-show 의 조건이 만족이 되었을 때 보이게 된다. 이때 inspect �
   <div v-show="!toggle">
     false
   </div>
-
 ```
 
 * v-if 를 사용한 코드
@@ -63,6 +66,4 @@ v-show 의 조건이 만족이 되었을 때 보이게 된다. 이때 inspect �
   <div v-else>
     false
   </div>
-
-
 ```
