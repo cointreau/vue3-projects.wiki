@@ -36,5 +36,33 @@
 ***
 
 
-### v-show
+### v-show & v-if
 
+v-show 의 조건이 만족이 되었을 때 보이게 된다. 이때 inspect 를 해보면 display가 None 으로 되어 있다.
+
+반면 v-if 를 사용했을 때는 inspect 를 해도 아예 div 가 보이지 않는다. 렌더링을 할 때 조건에 만족하는 것만 나오기 때문이다.
+
+* v-show 를 사용한 코드
+
+```
+  <div v-show="toggle">
+    true
+  </div>
+  <div v-show="!toggle">
+    false
+  </div>
+
+```
+
+* v-if 를 사용한 코드
+
+```
+  <div v-if="toggle">
+    true
+  </div>
+  <div v-else>
+    false
+  </div>
+
+
+```
