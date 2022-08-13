@@ -48,6 +48,7 @@ export default{
 https://www.nextree.co.kr/p8428/
 
 그리고 form 은 submit 을 하면 자동으로 reload 를 하도록 되어 있으므로, @submit.prevent 를 통해 이를 막을 수 있다.
+(이 때 prevent 를 event modifier 라고 한다)
 
 form 안에 있는 button 은 기본적으로 명시하지 않아도 type 이 submit 으로 된다. 
 
