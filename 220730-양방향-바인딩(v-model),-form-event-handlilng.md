@@ -41,10 +41,17 @@ export default{
 
 * div 태그는 그저 논리적인 구분일 뿐임.(레이아웃 설계 용도)
 
+* 태그의 class 속성은 대체로 스타일을 결정하는 것 같다.
+
 * form 태그는 입력된 데이터를 한번에 서버로 전송한다. 
+
 https://www.nextree.co.kr/p8428/
 
-* 태그의 class 속성은 대체로 스타일을 결정하는 것 같다.
+그리고 form 은 submit 을 하면 자동으로 reload 를 하도록 되어 있으므로, @submit.prevent 를 통해 이를 막을 수 있다.
+
+form 안에 있는 button 은 기본적으로 명시하지 않아도 type 이 submit 으로 된다. 
+
+https://nykim.work/96
 
 * @submit 은 form 이 제출될 때 실행되는 이벤트, 링크 참조
 
