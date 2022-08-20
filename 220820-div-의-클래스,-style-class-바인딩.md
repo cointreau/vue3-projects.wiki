@@ -14,6 +14,7 @@ https://www.codingfactory.net/11458
 두가지 방법이 있다.
 
 
+
 **class 바인딩**
 
 item.completed 가 true 일 때만 class 에 todo style 이 적용된다.
