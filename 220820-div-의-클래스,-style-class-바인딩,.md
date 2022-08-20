@@ -41,3 +41,9 @@ item.completed 가 true 일 때만 class 에 todo style 이 적용된다.
     :style="item.completed? todoStyle: {}"
 >{{ item.subject }}</label>
 ```
+
+***
+
+### v-for 내 idx 에 접근하기
+
+`v-for="(item, idx) in list"`  <-- idx 를 꼭 두번째에 넣어주어야 하는 것 같다.
